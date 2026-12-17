@@ -1,0 +1,3 @@
+[
+  {"command": "frame.create", "params": {"name": "Test Frame", "width": 400, "height": 800, "x": 0, "y": 0, "props": {"fill": "#CDE8A4"}}}
+]

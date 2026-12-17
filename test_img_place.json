@@ -1,0 +1,3 @@
+[
+  {"command": "image.place", "params": {"path": "figcraft_assets/screens/01_beranda.png", "x": 100, "y": 100, "width": 412, "height": 890, "name": "Device 01"}}
+]

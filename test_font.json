@@ -1,0 +1,22 @@
+[
+  {
+    "command": "page.rename",
+    "params": {
+      "name": "Test Font"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Namora Storage",
+      "x": 24,
+      "y": 24,
+      "props": {
+        "fontSize": 22,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  }
+]

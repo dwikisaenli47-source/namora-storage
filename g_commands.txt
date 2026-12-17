@@ -1,0 +1,154 @@
+timeline.place | Place Clip | {"item":id|"items":[id] (back to back, one undo step),"track":"V1"|id|"A1" (sound only)|"new" (a video track after the last)?,"audioTrack":"A1"|id|"new"?,"time":ticks|"frame":i64|"seconds":f64,"insert":bool,"sourceIn":ticks?,"duration":ticks?,"video":bool=true,"audio":bool=true}
+timeline.select | Select Clips | {"clips":[id],"transitions":[id]?,"add":bool,"toggle":bool,"linked":bool?}
+timeline.selectGap | Select Gap | {"track":"V1"|id,"time":ticks|"frame":n|"seconds":f}
+timeline.move | Move Clips | {"moves":[{"clip":id,"track":id|"V2"|"new" (after the last of its kind),"time":ticks}],"insert":bool,"linked":bool?,"copy":bool?}
+timeline.trim | Trim Edit | {"clip":id,"edge":"in|out","mode":"regular|ripple","delta":ticks|"deltaFrames":i64}
+timeline.roll | Rolling Edit | {"left":id,"right":id,"delta":ticks|"deltaFrames":i64,"followLinks"?:bool}
+timeline.slip | Slip | {"clip":id,"delta":ticks|"deltaFrames":i64}
+timeline.slide | Slide | {"clip":id,"delta":ticks|"deltaFrames":i64}
+timeline.rateStretch | Rate Stretch | {"clip":id,"edge":"in|out","delta":ticks}
+timeline.razor | Razor | {"time":ticks,"track":"V1"|id?,"clip":id?}
+timeline.setTrack | Track Settings | {"track":"V1"|id,"locked":bool?,"syncLock":bool?,"enabled":bool?,"muted":bool?,"solo":bool?,"name":str?,"volumeDb":f64?,"pan":f64?}
+timeline.setTargeting | Track Targeting | {"track":"V1"|id,"targeted":bool?,"sourcePatch":bool?}
+effects.apply | Apply Effect | {"clips":[id]?,"effect":"gaussian_blur|Gaussian Blur|ΓÇª"}
+effects.remove | Remove Effect | {"clip":id,"index":n}
+effects.select | Select Effect | {"clip":id,"effect":index|id}|{"none":true}
+effects.setParam | Set Effect Parameter | {"clip":id,"effect":"motion"|index,"param":str,"mask":n?,"value":num|[x,y]|"#rrggbb"|bool|path|"option name" (a choice takes its index or its name),"time":ticks? (where the keyframe goes when the parameter is animated, kept there even outside the clip; default: the playhead, pinned to the clip; a parameter that is not animated gets a new static value whatever the time),"keyframe":bool? (true: write a keyframe at `time` and animate the parameter),"merge":bool|key?,"begin":bool?}
+effects.toggleAnimation | Toggle Animation | {"clip":id,"effect":str|index,"param":str,"mask":n?}
+effects.toggleEnabled | Toggle Effect | {"clip":id,"index":n}
+effects.reset | Reset Effect | {"clip":id,"index":n}
+effects.resetParam | Reset Parameter | {"clip":id,"effect":str|index,"param":str}
+effects.addKeyframe | Add/Remove Keyframe | {"clip":id,"effect":str|index,"param":str,"mask":n?,"time":ticks?}
+effects.deleteKeyframe | Delete Keyframe | {"clip":id,"effect":str|index,"param":str,"mediaTime":ticks}
+effects.moveKeyframe | Move Keyframe | {"clip":id,"effect":str|index,"param":str,"mediaTime":ticks,"to":ticks,"value":any?,"merge":bool?,"begin":bool?}
+effects.moveKeyframes | Move Keyframes | {"keyframes":[{"clip":id,"effect":index,"param":str,"mask":n?,"time":mediaTicks}],"delta":timelineTicks}
+effects.setInterpolation | Keyframe Interpolation | {"clip":id,"effect":str|index,"param":str,"mediaTime":ticks,"interpolation":"linear|bezier|autoBezier|continuousBezier|hold|easeIn|easeOut"}
+effects.setKeyframe | Edit Keyframe | {"clip":id,"effect":str|index,"param":str,"mediaTime":ticks,"value":any?,"inInfluence":0..1?,"outInfluence":0..1?,"merge":bool?,"begin":bool?}
+effects.list | List Effects | {"kind":"Video"|"Audio"|"VideoTransition"|"AudioTransition"?,"folder":"Video Transitions/Wipe"?,"detail":bool?}
+effects.setDefaultTransition | Set Selected as Default Transition | {"effect":"constant_power|constant_gain|exponential_fade|<video transition>"}
+graphics.newText | Text | {"text":str="New Text","position":[x,y]? (point text: its alignment point on the first baseline; with `box`: the box's top-left corner),"box":[w,h]? (paragraph text wrapped in a box this size),"clip":id?,"newClip":bool?,"vertical":bool=false,"size":px=100,"font":str?,"fontStyle":str?,"seconds":f64=5,"track":index?,"time":ticks?}
+graphics.newShape | Shape | {"shape":"rectangle|ellipse|polygon|path","position":[x,y]? (the shape's centre),"size":[w,h]=[400,200],"points":[[x,y],ΓÇª]?,"clip":id? (add the shape to this graphic),"seconds":f64=5,"track":index?,"time":ticks?}
+graphics.setText | Edit Text | {"clip":id?,"layer":n|name?,"text":str,"merge":bool? (coalesce with the previous Edit Text undo step)}
+graphics.set | Set Graphic Properties | {"clip":id?,"layer":n|name?,"props":{"font":"Inter","font_style":"Bold","size":120,"align":"center","tracking":50,"leading":0,"fill_color":"#ffcc00","stroke":true,"stroke_width":6,"background":true,"shadow":true,"position":[x,y],"scale":100,"rotation":0,"opacity":100,ΓÇª},"time":ticks?,"merge":bool?,"begin":bool?}
+graphics.setTextType | Text Layer Type | {"clip":id?,"layer":n|name?,"type":"point|paragraph" (point: no box, handles scale the text; paragraph: the text wraps in a box that handles resize)}
+graphics.selectLayer | Select Graphic Layer | {"clip":id?,"layers":[n]}
+graphics.deleteLayer | Delete Graphic Layer | {"clip":id?,"layer":n?}
+graphics.arrangeLayer | Arrange Graphic Layer | {"clip":id?,"layer":n?,"to":"front|back|forward|backward"|index}
+graphics.align | Align Layers | {"clip":id?,"layers":[n]?,"align":"left|hcenter|right|top|vcenter|bottom","to":"frame|group|selection"="frame" (frame: each layer; group: the layers' union; one layer always aligns to the frame)}
+graphics.distribute | Distribute Layers | {"clip":id?,"layers":[n] (3 or more)?,"axis":"horizontal|vertical","space":bool=false (equal gaps instead of equal centre spacing)}
+graphics.list | List Graphic Layers | {"clip":id?}
+graphics.newVerticalText | Vertical Text | {"text":str="New Text","position":[x,y]?,"clip":id?,"size":px=100,"seconds":f64=5,"time":ticks?}
+graphics.newRectangle | Rectangle | {"position":[x,y]?,"size":[w,h]=[400,200],"clip":id?,"seconds":f64=5,"track":index?,"time":ticks?}
+graphics.newEllipse | Ellipse | {"position":[x,y]?,"size":[w,h]=[400,200],"clip":id?,"seconds":f64=5,"track":index?,"time":ticks?}
+graphics.newPolygon | Polygon | {"position":[x,y]?,"size":[w,h]=[300,300],"sides":n=6,"clip":id?,"seconds":f64=5,"track":index?,"time":ticks?}
+graphics.newFromFile | From fileΓÇª | {"path":str,"time":ticks?,"track":index?} (imports the image or video and places it above the clips at the playhead)
+graphics.alignFrame.left | Left | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignFrame.hcenter | Center Horizontally | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignFrame.right | Right | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignFrame.top | Top | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignFrame.vcenter | Center Vertically | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignFrame.bottom | Bottom | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignGroup.left | Left | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignGroup.hcenter | Center Horizontally | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignGroup.right | Right | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignGroup.top | Top | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignGroup.vcenter | Center Vertically | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignGroup.bottom | Bottom | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignSelection.left | Left | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignSelection.hcenter | Center Horizontally | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignSelection.right | Right | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignSelection.top | Top | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignSelection.vcenter | Center Vertically | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.alignSelection.bottom | Bottom | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.distributeVertically | Distribute Vertically | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.distributeSpaceVertically | Distribute Space Vertically | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.distributeHorizontally | Distribute Horizontally | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.distributeSpaceHorizontally | Distribute Space Horizontally | {"clip":id?,"layers":[n]? (default: the selected layers; selected video clips move by Motion Position)}
+graphics.bringToFront | Bring to Front | {"clip":id?,"layer":n?}
+graphics.bringForward | Bring Forward | {"clip":id?,"layer":n?}
+graphics.sendBackward | Send Backward | {"clip":id?,"layer":n?}
+graphics.sendToBack | Send to Back | {"clip":id?,"layer":n?}
+graphics.selectNextGraphic | Select Next Graphic | {}
+graphics.selectPreviousGraphic | Select Previous Graphic | {}
+graphics.selectNextLayer | Select Next Layer | {}
+graphics.selectPreviousLayer | Select Previous Layer | {}
+graphics.resetAllParameters | Reset All Parameters | {"clip":id?,"layers":[n]? (default: the selected layers, else all)}
+graphics.resetDuration | Reset Duration | {"clip":id?,"seconds":f64=5 (the default graphic duration; limited by the next clip on the track)}
+graphics.template.list | List Graphics Templates | {"query":str? (search names, categories, descriptions, tags),"category":str?,"source":"builtin|user"?}
+graphics.template.apply | Apply Graphics Template | {"template":id|name|path,"values":{control id or name: value}?,"time":ticks?,"track":index?}
+graphics.template.export | Export As Motion Graphics TemplateΓÇª | {"clip":id?,"name":str,"category":str="My Templates","description":str?,"controls":[{"layer":n|name,"param":"text|fill_color|size|font|position|enabled|ΓÇª","name":str?,"kind":"text|color|slider|checkbox|font|position"?,"min":f64?,"max":f64?,"id":str?}]? (default: each text layer's text),"path":str? (default: the user templates folder),"embedFonts":bool=false,"fontLicense":str?}
+graphics.template.install | Install Motion Graphics TemplateΓÇª | {"path":str (a .fcgt file; Adobe .mogrt files are refused)}
+graphics.template.remove | Remove Graphics Template | {"template":id|name (a user template)}
+graphics.template.set | Set Template Property | {"clip":id?,"control":id|name,"value":any} or {"clip":id?,"values":{control: value}}
+graphics.template.controls | List Template Properties | {"clip":id?}
+graphics.template.thumbnail | Graphics Template Thumbnail | {"template":id|name|path,"width":px=320,"path":str? (write a PNG there; else returned as pngBase64)}
+graphics.setRoll | Roll/Crawl Options | {"clip":id?,"mode":"off|roll|crawlLeft|crawlRight"?,"startOffScreen":bool?,"endOffScreen":bool?,"prerollFrames":n?,"easeInFrames":n?,"easeOutFrames":n?,"postrollFrames":n? (or ΓÇªSeconds, or ticks as preroll/easeIn/easeOut/postroll)}
+graphics.setResponsiveTime | Responsive Design - Time | {"clip":id?,"introFrames":n?,"outroFrames":n? (or introSeconds / outroSeconds, or ticks as intro / outro)}
+graphics.pin | Responsive Design - Position | {"clip":id?,"layer":n|name?,"to":"frame"|"none"|layer index|layer name,"edges":["left","top","right","bottom"]|"all"="all"}
+graphics.setCharStyle | Character Style | {"clip":id?,"layer":n|name?,"start":char=0,"end":char=len,"style":{"font":str,"fontStyle":str,"size":px,"color":"#rrggbb","bold":bool,"italic":bool,"underline":bool,"tracking":n,"baselineShift":px,"caps":"normal|all caps|small caps"},"clear":bool? (remove styles from the range)}
+graphics.upgradeCaption | Upgrade Caption to Graphic | {"captions":[id]? (default: the selected captions, else the one under the playhead)}
+graphics.upgradeToSourceGraphic | Upgrade to Source Graphic | {"clip":id?}
+graphics.fonts.used | List Fonts Used | {}
+timeline.selectClipAtPlayhead | Select Clip at Playhead | {}
+timeline.selectNextClip | Select Next Clip | {}
+timeline.selectPrevClip | Select Previous Clip | {}
+timeline.nudgeLeft | Nudge Clip Selection Left One Frame | {}
+timeline.nudgeRight | Nudge Clip Selection Right One Frame | {}
+timeline.nudgeLeft5 | Nudge Clip Selection Left Five Frames | {}
+timeline.nudgeRight5 | Nudge Clip Selection Right Five Frames | {}
+timeline.nudgeUp | Nudge Clip Selection Up | {}
+timeline.nudgeDown | Nudge Clip Selection Down | {}
+timeline.slipLeft | Slip Clip Selection Left One Frame | {}
+timeline.slipRight | Slip Clip Selection Right One Frame | {}
+timeline.slipLeft5 | Slip Clip Selection Left Five Frames | {}
+timeline.slipRight5 | Slip Clip Selection Right Five Frames | {}
+timeline.slideLeft | Slide Clip Selection Left One Frame | {}
+timeline.slideRight | Slide Clip Selection Right One Frame | {}
+timeline.slideLeft5 | Slide Clip Selection Left Five Frames | {}
+timeline.slideRight5 | Slide Clip Selection Right Five Frames | {}
+timeline.toggleAllVideoTargets | Toggle All Video Targets | {}
+timeline.toggleAllAudioTargets | Toggle All Audio Targets | {}
+timeline.toggleAllSourceVideo | Toggle All Source Video | {}
+timeline.toggleAllSourceAudio | Toggle All Source Audio | {}
+timeline.moveVideoTargetsUp | Move All Video Targets Up | {}
+timeline.moveVideoTargetsDown | Move All Video Targets Down | {}
+timeline.moveAudioTargetsUp | Move All Audio Targets Up | {}
+timeline.moveAudioTargetsDown | Move All Audio Targets Down | {}
+timeline.toggleMuteTargetedAudio | Toggle Mute for All Targeted Audio Tracks | {}
+timeline.toggleSoloTargetedAudio | Toggle Solo for All Targeted Audio Tracks | {}
+timeline.toggleOutputTargetedVideo | Toggle Track Output for All Targeted Video Tracks | {}
+graphics.fontSizeUp | Increase Font Size by One Unit | {}
+graphics.fontSizeDown | Decrease Font Size by One Unit | {}
+graphics.fontSizeUp5 | Increase Font Size by Five Units | {}
+graphics.fontSizeDown5 | Decrease Font Size by Five Units | {}
+graphics.leadingUp | Increase Leading by One Unit | {}
+graphics.leadingDown | Decrease Leading by One Unit | {}
+graphics.leadingUp5 | Increase Leading by Five Units | {}
+graphics.leadingDown5 | Decrease Leading by Five Units | {}
+graphics.alignTextLeft | Left align text | {}
+graphics.alignTextCenter | Center align text | {}
+graphics.alignTextRight | Right align text | {}
+graphics.nudgeLeft | Nudge Selected Object to left by one | {}
+graphics.nudgeRight | Nudge Selected Object to right by one | {}
+graphics.nudgeUp | Nudge Selected Object up by one | {}
+graphics.nudgeDown | Nudge Selected Object down by one | {}
+graphics.nudgeLeft5 | Nudge Selected Object to left by five | {}
+graphics.nudgeRight5 | Nudge Selected Object to right by five | {}
+graphics.nudgeUp5 | Nudge Selected Object up by five | {}
+graphics.nudgeDown5 | Nudge Selected Object down by five | {}
+timeline.toggleTargetV1 | Toggle Target Video 1 | {}
+timeline.toggleTargetV2 | Toggle Target Video 2 | {}
+timeline.toggleTargetV3 | Toggle Target Video 3 | {}
+timeline.toggleTargetV4 | Toggle Target Video 4 | {}
+timeline.toggleTargetV5 | Toggle Target Video 5 | {}
+timeline.toggleTargetV6 | Toggle Target Video 6 | {}
+timeline.toggleTargetV7 | Toggle Target Video 7 | {}
+timeline.toggleTargetV8 | Toggle Target Video 8 | {}
+timeline.toggleTargetA1 | Toggle Target Audio 1 | {}
+timeline.toggleTargetA2 | Toggle Target Audio 2 | {}
+timeline.toggleTargetA3 | Toggle Target Audio 3 | {}
+timeline.toggleTargetA4 | Toggle Target Audio 4 | {}
+timeline.toggleTargetA5 | Toggle Target Audio 5 | {}
+timeline.toggleTargetA6 | Toggle Target Audio 6 | {}
+timeline.toggleTargetA7 | Toggle Target Audio 7 | {}
+timeline.toggleTargetA8 | Toggle Target Audio 8 | {}

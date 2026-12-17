@@ -1,0 +1,48 @@
+[
+  {
+    "command": "variable.createCollection",
+    "params": {
+      "name": "Namora Design Tokens"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Design Tokens",
+      "name": "Color/Brand Lime",
+      "type": "color",
+      "value": "#8FD02F"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Design Tokens",
+      "name": "Color/Brand Deep",
+      "type": "color",
+      "value": "#47800A"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Design Tokens",
+      "name": "Color/WhatsApp Green",
+      "type": "color",
+      "value": "#25D366"
+    }
+  },
+  {
+    "command": "style.create",
+    "params": {
+      "type": "paint",
+      "name": "Brand / Lime",
+      "value": [
+        {
+          "type": "solid",
+          "color": "#8FD02F"
+        }
+      ]
+    }
+  }
+]

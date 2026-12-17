@@ -1,0 +1,125 @@
+{
+  "comments": [],
+  "current_page": 1,
+  "document_colors": [],
+  "format": "figcraft",
+  "imageIndex": [
+    {
+      "hash": "8905873fbaf9b78e30cb5da50a35f8254f624a2751e9f6ab73b14810a3edd93e",
+      "height": 1780,
+      "width": 824
+    }
+  ],
+  "name": "test_img_style",
+  "next_id": 3,
+  "nodes": {
+    "1": {
+      "background": {
+        "a": 1.0,
+        "b": 0.9607843160629272,
+        "g": 0.9607843160629272,
+        "r": 0.9607843160629272
+      },
+      "children": [
+        2
+      ],
+      "flows": [],
+      "height": 0.0,
+      "id": 1,
+      "name": "Page 1",
+      "prototype": {
+        "background": {
+          "a": 1.0,
+          "b": 0.11764705926179886,
+          "g": 0.11764705926179886,
+          "r": 0.11764705926179886
+        },
+        "device": "None",
+        "rotation": "portrait"
+      },
+      "type": "page",
+      "width": 0.0
+    },
+    "2": {
+      "blend": "normal",
+      "corners": {
+        "radii": [
+          28.0,
+          28.0,
+          28.0,
+          28.0
+        ],
+        "smoothing": 0.0
+      },
+      "fills": [
+        {
+          "blend": "normal",
+          "crop": null,
+          "filters": {
+            "contrast": 0.0,
+            "exposure": 0.0,
+            "highlights": 0.0,
+            "saturation": 0.0,
+            "shadows": 0.0,
+            "temperature": 0.0,
+            "tint": 0.0
+          },
+          "image": "8905873fbaf9b78e30cb5da50a35f8254f624a2751e9f6ab73b14810a3edd93e",
+          "opacity": 1.0,
+          "rotation": 0,
+          "scale": 1.0,
+          "scale_mode": "fill",
+          "type": "image",
+          "visible": true
+        }
+      ],
+      "height": 890.0,
+      "id": 2,
+      "name": "Device 01",
+      "parent": 1,
+      "stroke": {
+        "align": "inside",
+        "cap_end": "none",
+        "cap_start": "none",
+        "dashes": [],
+        "join": "miter",
+        "miter_limit": 4.0,
+        "sides": null,
+        "weight": 2.0
+      },
+      "strokes": [
+        {
+          "blend": "normal",
+          "color": {
+            "a": 1.0,
+            "b": 0.054901961237192154,
+            "g": 0.0941176488995552,
+            "r": 0.0784313753247261
+          },
+          "opacity": 1.0,
+          "type": "solid",
+          "visible": true
+        }
+      ],
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        100.0,
+        100.0
+      ],
+      "type": "rectangle",
+      "width": 412.0
+    }
+  },
+  "pages": [
+    1
+  ],
+  "styles": [],
+  "variables": {
+    "collections": [],
+    "variables": []
+  },
+  "version": 1
+}

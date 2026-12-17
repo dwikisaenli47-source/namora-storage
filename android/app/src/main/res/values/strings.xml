@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NamoraStorage</string>
+    <string name="title_activity_main">NamoraStorage</string>
+    <string name="package_name">com.namora.storage</string>
+    <string name="custom_url_scheme">com.namora.storage</string>
+</resources>

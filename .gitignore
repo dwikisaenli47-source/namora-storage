@@ -1,0 +1,21 @@
+node_modules/
+www/node_modules/
+.idea/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+*.apk
+*.aab
+*.rar
+*.zip
+*.mp4
+*.mov
+*.log
+.env
+.env.*
+FilmCraft Previews/
+vo_out/
+video_assets/
+audio_assets/
+ui_frames/

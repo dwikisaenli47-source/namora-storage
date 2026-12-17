@@ -1,0 +1,4879 @@
+[
+  {
+    "command": "variable.createCollection",
+    "params": {
+      "name": "Namora Theme Colors",
+      "modes": [
+        "Light",
+        "Dark"
+      ]
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Brand/Lime",
+      "type": "color",
+      "values": {
+        "Light": "#8FD02F",
+        "Dark": "#9AD93A"
+      },
+      "description": "Primary action & FAB button"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Brand/Deep",
+      "type": "color",
+      "values": {
+        "Light": "#47800A",
+        "Dark": "#A9E04D"
+      },
+      "description": "Brand accents and deep text"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Brand/Hero",
+      "type": "color",
+      "values": {
+        "Light": "#CDE8A4",
+        "Dark": "#2C4015"
+      },
+      "description": "Hero banner background"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Brand/Soft",
+      "type": "color",
+      "values": {
+        "Light": "#E2F1CB",
+        "Dark": "#27361A"
+      },
+      "description": "Soft badge & selection"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Action/WhatsApp",
+      "type": "color",
+      "value": "#25D366",
+      "description": "WhatsApp share button"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Movement/In",
+      "type": "color",
+      "value": "#5FA515",
+      "description": "Barang Masuk indicator"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Movement/Out",
+      "type": "color",
+      "value": "#2F7FD1",
+      "description": "Barang Keluar indicator"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Movement/Out-Soft",
+      "type": "color",
+      "values": {
+        "Light": "#DCEAF9",
+        "Dark": "#1A2B40"
+      },
+      "description": "Outbound pill background"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Status/Warn",
+      "type": "color",
+      "values": {
+        "Light": "#7A4300",
+        "Dark": "#F2B36A"
+      },
+      "description": "Stok Menipis text"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Status/Warn-Bg",
+      "type": "color",
+      "values": {
+        "Light": "#FDEBD0",
+        "Dark": "#3A2A12"
+      },
+      "description": "Stok Menipis badge"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Status/Bad",
+      "type": "color",
+      "values": {
+        "Light": "#9E2229",
+        "Dark": "#F29A9E"
+      },
+      "description": "Stok Kosong text"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Status/Bad-Bg",
+      "type": "color",
+      "values": {
+        "Light": "#FBE1E2",
+        "Dark": "#3B1B1D"
+      },
+      "description": "Stok Kosong badge"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Neutral/Ink",
+      "type": "color",
+      "values": {
+        "Light": "#14180E",
+        "Dark": "#EFF3E6"
+      },
+      "description": "Primary text color"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Neutral/Muted",
+      "type": "color",
+      "values": {
+        "Light": "#6C7360",
+        "Dark": "#98A08B"
+      },
+      "description": "Secondary text color"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Neutral/Background",
+      "type": "color",
+      "values": {
+        "Light": "#EDEFE8",
+        "Dark": "#0C0F09"
+      },
+      "description": "App canvas ground"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Neutral/Card",
+      "type": "color",
+      "values": {
+        "Light": "#FFFFFF",
+        "Dark": "#161A11"
+      },
+      "description": "Surface container"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Neutral/Field",
+      "type": "color",
+      "values": {
+        "Light": "#F2F4EC",
+        "Dark": "#1F2418"
+      },
+      "description": "Inputs and field background"
+    }
+  },
+  {
+    "command": "variable.create",
+    "params": {
+      "collection": "Namora Theme Colors",
+      "name": "Neutral/Border",
+      "type": "color",
+      "values": {
+        "Light": "#E3E7DA",
+        "Dark": "#272D1F"
+      },
+      "description": "Subtle borders and dividers"
+    }
+  },
+  {
+    "command": "style.create",
+    "params": {
+      "type": "paint",
+      "name": "Brand / Lime",
+      "value": [
+        {
+          "type": "solid",
+          "color": "#8FD02F"
+        }
+      ]
+    }
+  },
+  {
+    "command": "style.create",
+    "params": {
+      "type": "paint",
+      "name": "Brand / Deep",
+      "value": [
+        {
+          "type": "solid",
+          "color": "#47800A"
+        }
+      ]
+    }
+  },
+  {
+    "command": "style.create",
+    "params": {
+      "type": "paint",
+      "name": "Brand / Hero",
+      "value": [
+        {
+          "type": "solid",
+          "color": "#CDE8A4"
+        }
+      ]
+    }
+  },
+  {
+    "command": "style.create",
+    "params": {
+      "type": "paint",
+      "name": "Action / WhatsApp",
+      "value": [
+        {
+          "type": "solid",
+          "color": "#25D366"
+        }
+      ]
+    }
+  },
+  {
+    "command": "style.create",
+    "params": {
+      "type": "paint",
+      "name": "Neutral / Card",
+      "value": [
+        {
+          "type": "solid",
+          "color": "#FFFFFF"
+        }
+      ]
+    }
+  },
+  {
+    "command": "style.create",
+    "params": {
+      "type": "paint",
+      "name": "Neutral / Background",
+      "value": [
+        {
+          "type": "solid",
+          "color": "#EDEFE8"
+        }
+      ]
+    }
+  },
+  {
+    "command": "page.rename",
+    "params": {
+      "name": "📱 Mobile Screens"
+    }
+  },
+  {
+    "command": "page.setBackground",
+    "params": {
+      "color": "#E8EBE2"
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "App Header Banner",
+      "x": 80,
+      "y": 60,
+      "width": 2360,
+      "height": 120,
+      "props": {
+        "fill": "#CDE8A4",
+        "cornerRadius": 24,
+        "stroke": "#8FD02F",
+        "strokeWeight": 2
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "NamoraStorage — Mobile UI/UX Design System",
+      "x": 120,
+      "y": 88,
+      "props": {
+        "fontSize": 26,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Linen Inventory & Stock Management · Full Application Screens & Flows with WhatsApp Sharing & SheetJS Excel Export",
+      "x": 120,
+      "y": 128,
+      "props": {
+        "fontSize": 14,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "01 · CORE NAVIGATION & INVENTORY CATALOG",
+      "x": 80,
+      "y": 220,
+      "props": {
+        "fontSize": 20,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Beranda ringkasan stok, katalog barang linen, sheet spesifikasi produk, dan formulir perubahan data.",
+      "x": 80,
+      "y": 250,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag CORE VIEW",
+      "x": 80,
+      "y": 290,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#8FD02F",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "CORE VIEW",
+      "x": 92,
+      "y": 296,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#16210A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "01 · Beranda (Dashboard)",
+      "x": 80,
+      "y": 324,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Ring chart persentase stok aman, kalender mingguan & daftar stok kantor.",
+      "x": 80,
+      "y": 350,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/01_beranda.png",
+      "x": 80,
+      "y": 380,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 01 · Beranda (Dashboard)"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag CORE VIEW",
+      "x": 560,
+      "y": 290,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#8FD02F",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "CORE VIEW",
+      "x": 572,
+      "y": 296,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#16210A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "02 · Daftar Barang",
+      "x": 560,
+      "y": 324,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Katalog barang lengkap, pencarian instan, filter chip & status stok.",
+      "x": 560,
+      "y": 350,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/02_daftar_barang.png",
+      "x": 560,
+      "y": 380,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 02 · Daftar Barang"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag DETAIL SHEET",
+      "x": 1040,
+      "y": 290,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#E2F1CB",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "DETAIL SHEET",
+      "x": 1052,
+      "y": 296,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "03 · Detail Barang",
+      "x": 1040,
+      "y": 324,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Spesifikasi dimensi (P×L×B), swatch warna, riwayat mutasi & CTA.",
+      "x": 1040,
+      "y": 350,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/03_detail_barang.png",
+      "x": 1040,
+      "y": 380,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 03 · Detail Barang"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag FORM SHEET",
+      "x": 1520,
+      "y": 290,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#E2F1CB",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "FORM SHEET",
+      "x": 1532,
+      "y": 296,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "04 · Form Ubah / Tambah",
+      "x": 1520,
+      "y": 324,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Picker Kamera/Galeri, 8 preset warna bahan, dimensi kain & satuan.",
+      "x": 1520,
+      "y": 350,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/04_form_barang.png",
+      "x": 1520,
+      "y": 380,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 04 · Form Ubah / Tambah"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "02 · STOCK MOVEMENTS & WHATSAPP SHARING",
+      "x": 80,
+      "y": 1360,
+      "props": {
+        "fontSize": 20,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Pencatatan barang masuk & keluar, bukti foto wajib, konfirmasi sukses, dan pengiriman otomatis ke WhatsApp.",
+      "x": 80,
+      "y": 1390,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag MODAL FAB",
+      "x": 80,
+      "y": 1430,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#8FD02F",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "MODAL FAB",
+      "x": 92,
+      "y": 1436,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#16210A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "05 · Quick Action Sheet",
+      "x": 80,
+      "y": 1464,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Modal cepat dari FAB tengah: Barang Masuk (hijau) & Barang Keluar (biru).",
+      "x": 80,
+      "y": 1490,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/05_quick_actions.png",
+      "x": 80,
+      "y": 1520,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 05 · Quick Action Sheet"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag INBOUND",
+      "x": 560,
+      "y": 1430,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#5FA515",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "INBOUND",
+      "x": 572,
+      "y": 1436,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "06 · Catat Barang Masuk",
+      "x": 560,
+      "y": 1464,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Foto wajib (Kamera/Galeri), pilihan barang terdaftar/baru & stepper jumlah.",
+      "x": 560,
+      "y": 1490,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/06_barang_masuk.png",
+      "x": 560,
+      "y": 1520,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 06 · Catat Barang Masuk"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag OUTBOUND",
+      "x": 1040,
+      "y": 1430,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#2F7FD1",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "OUTBOUND",
+      "x": 1052,
+      "y": 1436,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "07 · Catat Barang Keluar",
+      "x": 1040,
+      "y": 1464,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Validasi stok tersedia, preview stok sesudah, dan catatan tujuan/pelanggan.",
+      "x": 1040,
+      "y": 1490,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/07_barang_keluar.png",
+      "x": 1040,
+      "y": 1520,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 07 · Catat Barang Keluar"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag WHATSAPP",
+      "x": 1520,
+      "y": 1430,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#25D366",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "WHATSAPP",
+      "x": 1532,
+      "y": 1436,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "08 · Sukses & Bagikan ke WA",
+      "x": 1520,
+      "y": 1464,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Konfirmasi data tersimpan dengan tombol hijau Bagikan ke WhatsApp (#25D366).",
+      "x": 1520,
+      "y": 1490,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/08_sukses_whatsapp.png",
+      "x": 1520,
+      "y": 1520,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 08 · Sukses & Bagikan ke WA"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag RECEIPT",
+      "x": 2000,
+      "y": 1430,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#25D366",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "RECEIPT",
+      "x": 2012,
+      "y": 1436,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "09 · Detail Catatan Transaksi",
+      "x": 2000,
+      "y": 1464,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Foto transaksi, download ke galeri HP, dan kirim ulang via WhatsApp.",
+      "x": 2000,
+      "y": 1490,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/09_detail_transaksi.png",
+      "x": 2000,
+      "y": 1520,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 09 · Detail Catatan Transaksi"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "03 · REPORTING, ARCHIVE & SETTINGS",
+      "x": 80,
+      "y": 2500,
+      "props": {
+        "fontSize": 20,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Grafik batang interaktif harian, ekspor spreadsheet Excel (.xlsx), arsip barang, dan pengingat harian 18.00.",
+      "x": 80,
+      "y": 2530,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag ANALYTICS",
+      "x": 80,
+      "y": 2570,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#CDE8A4",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "ANALYTICS",
+      "x": 92,
+      "y": 2576,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "10 · Laporan Harian",
+      "x": 80,
+      "y": 2604,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Grafik batang harian (Masuk vs Keluar), navigasi minggu & daftar mutasi.",
+      "x": 80,
+      "y": 2630,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/10_laporan_harian.png",
+      "x": 80,
+      "y": 2660,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 10 · Laporan Harian"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag SETTINGS",
+      "x": 560,
+      "y": 2570,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#8FD02F",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "SETTINGS",
+      "x": 572,
+      "y": 2576,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#16210A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "11 · Menu Utama",
+      "x": 560,
+      "y": 2604,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Navigasi fitur admin: Unduh Rekap Excel, Arsip Barang & Pengingat.",
+      "x": 560,
+      "y": 2630,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/11_menu_utama.png",
+      "x": 560,
+      "y": 2660,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 11 · Menu Utama"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag EXCEL EXPORT",
+      "x": 1040,
+      "y": 2570,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#107C41",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "EXCEL EXPORT",
+      "x": 1052,
+      "y": 2576,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "12 · Unduh Rekap Excel",
+      "x": 1040,
+      "y": 2604,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Pilihan periode (Hari ini, 7 Hari, Bulan ini, Custom) & ekspor SheetJS 5 sheet.",
+      "x": 1040,
+      "y": 2630,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/12_unduh_excel.png",
+      "x": 1040,
+      "y": 2660,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 12 · Unduh Rekap Excel"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag ARCHIVE",
+      "x": 1520,
+      "y": 2570,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#9E2229",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "ARCHIVE",
+      "x": 1532,
+      "y": 2576,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "13 · Arsip Barang",
+      "x": 1520,
+      "y": 2604,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Daftar stok habis atau dihapus dengan opsi Pulihkan atau Hapus Permanen.",
+      "x": 1520,
+      "y": 2630,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/13_arsip_barang.png",
+      "x": 1520,
+      "y": 2660,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 13 · Arsip Barang"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Tag REMINDER",
+      "x": 2000,
+      "y": 2570,
+      "width": 110,
+      "height": 26,
+      "props": {
+        "fill": "#8FD02F",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "REMINDER",
+      "x": 2012,
+      "y": 2576,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#16210A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "14 · Pengingat Stok 18.00",
+      "x": 2000,
+      "y": 2604,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Ringkasan mutasi harian, integrasi Google Calendar & notifikasi web.",
+      "x": 2000,
+      "y": 2630,
+      "width": 412,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "path": "figcraft_assets/screens/14_pengingat_harian.png",
+      "x": 2000,
+      "y": 2660,
+      "width": 412,
+      "height": 890,
+      "name": "Device · 14 · Pengingat Stok 18.00"
+    }
+  },
+  {
+    "command": "node.set",
+    "params": {
+      "cornerRadius": 28,
+      "stroke": "#14180E",
+      "strokeWeight": 2
+    }
+  },
+  {
+    "command": "page.add",
+    "params": {
+      "name": "🧩 UI Components"
+    }
+  },
+  {
+    "command": "page.setBackground",
+    "params": {
+      "color": "#EDEFE8"
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Components Header Banner",
+      "x": 80,
+      "y": 60,
+      "width": 1800,
+      "height": 110,
+      "props": {
+        "fill": "#CDE8A4",
+        "cornerRadius": 20,
+        "stroke": "#8FD02F",
+        "strokeWeight": 2
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "NamoraStorage — UI Component Library & Kit",
+      "x": 120,
+      "y": 88,
+      "props": {
+        "fontSize": 24,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Modular, reusable mobile UI elements built for touch responsiveness and clean visual hierarchy",
+      "x": 120,
+      "y": 124,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "1. Navigation Tab Bar (Mobile Shell)",
+      "x": 80,
+      "y": 220,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Component · TabBar Shell",
+      "x": 80,
+      "y": 255,
+      "width": 412,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": [
+          24,
+          24,
+          0,
+          0
+        ],
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Beranda",
+      "x": 110,
+      "y": 310,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Barang",
+      "x": 180,
+      "y": 310,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "FAB Button",
+      "x": 256,
+      "y": 250,
+      "width": 60,
+      "height": 60,
+      "props": {
+        "fill": "#8FD02F",
+        "stroke": "#FFFFFF",
+        "strokeWeight": 4
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "+",
+      "x": 279,
+      "y": 264,
+      "props": {
+        "fontSize": 26,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#16210A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Laporan",
+      "x": 350,
+      "y": 310,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Menu",
+      "x": 425,
+      "y": 310,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "2. Button Hierarchy & CTAs",
+      "x": 560,
+      "y": 220,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn Primary",
+      "x": 560,
+      "y": 255,
+      "width": 380,
+      "height": 48,
+      "props": {
+        "fill": "#8FD02F",
+        "cornerRadius": 16
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Simpan ke stok (Primary CTA)",
+      "x": 660,
+      "y": 270,
+      "props": {
+        "fontSize": 14,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#16210A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn WhatsApp",
+      "x": 560,
+      "y": 315,
+      "width": 380,
+      "height": 48,
+      "props": {
+        "fill": "#25D366",
+        "cornerRadius": 16
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Bagikan ke WhatsApp (#25D366)",
+      "x": 645,
+      "y": 330,
+      "props": {
+        "fontSize": 14,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn Ghost",
+      "x": 560,
+      "y": 375,
+      "width": 380,
+      "height": 44,
+      "props": {
+        "fill": "#FFFFFF",
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1.5,
+        "cornerRadius": 14
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Simpan foto ke HP (Secondary)",
+      "x": 665,
+      "y": 388,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Btn Danger",
+      "x": 560,
+      "y": 430,
+      "width": 180,
+      "height": 40,
+      "props": {
+        "fill": "#9E2229",
+        "cornerRadius": 12
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Hapus permanen",
+      "x": 595,
+      "y": 442,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "3. Status Chips & Movement Badges",
+      "x": 1020,
+      "y": 220,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Chip Aman",
+      "x": 1020,
+      "y": 260,
+      "width": 90,
+      "height": 32,
+      "props": {
+        "fill": "#E2F1CB",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "● Aman",
+      "x": 1038,
+      "y": 268,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Chip Menipis",
+      "x": 1125,
+      "y": 260,
+      "width": 105,
+      "height": 32,
+      "props": {
+        "fill": "#FDEBD0",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "● Menipis",
+      "x": 1142,
+      "y": 268,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#7A4300"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Chip Kosong",
+      "x": 1245,
+      "y": 260,
+      "width": 95,
+      "height": 32,
+      "props": {
+        "fill": "#FBE1E2",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "● Kosong",
+      "x": 1262,
+      "y": 268,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#9E2229"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Pill Masuk",
+      "x": 1020,
+      "y": 310,
+      "width": 160,
+      "height": 34,
+      "props": {
+        "fill": "#E2F1CB",
+        "cornerRadius": 10
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "↓ +20 Masuk (pcs)",
+      "x": 1040,
+      "y": 319,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#5FA515"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Pill Keluar",
+      "x": 1195,
+      "y": 310,
+      "width": 160,
+      "height": 34,
+      "props": {
+        "fill": "#DCEAF9",
+        "cornerRadius": 10
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "↑ −10 Keluar (pcs)",
+      "x": 1215,
+      "y": 319,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#2F7FD1"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "4. Stepper & Dual Photo Picker",
+      "x": 1480,
+      "y": 220,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Stepper Box",
+      "x": 1480,
+      "y": 260,
+      "width": 220,
+      "height": 48,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 14,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "−",
+      "x": 1500,
+      "y": 272,
+      "props": {
+        "fontSize": 20,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "25 pcs",
+      "x": 1565,
+      "y": 274,
+      "props": {
+        "fontSize": 15,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "+",
+      "x": 1665,
+      "y": 272,
+      "props": {
+        "fontSize": 20,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Picker Kamera",
+      "x": 1480,
+      "y": 325,
+      "width": 165,
+      "height": 75,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "📷 Kamera",
+      "x": 1522,
+      "y": 352,
+      "props": {
+        "fontSize": 14,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Picker Galeri",
+      "x": 1660,
+      "y": 325,
+      "width": 165,
+      "height": 75,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "🖼 Galeri",
+      "x": 1705,
+      "y": 352,
+      "props": {
+        "fontSize": 14,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "5. Inventory Product Card (Master List Item)",
+      "x": 80,
+      "y": 540,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Item Card Component",
+      "x": 80,
+      "y": 575,
+      "width": 440,
+      "height": 86,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 18,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card Swatch",
+      "x": 96,
+      "y": 590,
+      "width": 56,
+      "height": 56,
+      "props": {
+        "fill": "#5FA515",
+        "cornerRadius": 14
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Sprei Katun Queen",
+      "x": 168,
+      "y": 590,
+      "props": {
+        "fontSize": 15,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "200 × 160 cm · 450 g",
+      "x": 168,
+      "y": 612,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "Color Dot",
+      "x": 168,
+      "y": 634,
+      "width": 8,
+      "height": 8,
+      "props": {
+        "fill": "#B9B7B0"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Putih · Polos",
+      "x": 182,
+      "y": 631,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "25 pcs",
+      "x": 420,
+      "y": 590,
+      "props": {
+        "fontSize": 15,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card Chip",
+      "x": 415,
+      "y": 616,
+      "width": 75,
+      "height": 24,
+      "props": {
+        "fill": "#E2F1CB",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Aman",
+      "x": 438,
+      "y": 621,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "6. Search Bar & Filter Chips",
+      "x": 560,
+      "y": 540,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Search Bar",
+      "x": 560,
+      "y": 575,
+      "width": 440,
+      "height": 48,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "🔍  Cari nama, warna, desain, kode...",
+      "x": 580,
+      "y": 590,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Chip Semua On",
+      "x": 560,
+      "y": 635,
+      "width": 85,
+      "height": 34,
+      "props": {
+        "fill": "#47800A",
+        "cornerRadius": 999
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Semua",
+      "x": 582,
+      "y": 644,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Chip Aman Off",
+      "x": 655,
+      "y": 635,
+      "width": 85,
+      "height": 34,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 999,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Aman",
+      "x": 680,
+      "y": 644,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Chip Menipis Off",
+      "x": 750,
+      "y": 635,
+      "width": 95,
+      "height": 34,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 999,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Menipis",
+      "x": 772,
+      "y": 644,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Chip Kosong Off",
+      "x": 855,
+      "y": 635,
+      "width": 90,
+      "height": 34,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 999,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Kosong",
+      "x": 878,
+      "y": 644,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "7. Dashboard Hero Banner (Stock Ratio)",
+      "x": 1040,
+      "y": 540,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Hero Card Component",
+      "x": 1040,
+      "y": 575,
+      "width": 440,
+      "height": 130,
+      "props": {
+        "fill": "#CDE8A4",
+        "cornerRadius": 22
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Persentase Stok Aman",
+      "x": 1065,
+      "y": 595,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "86% Aman",
+      "x": 1065,
+      "y": 622,
+      "props": {
+        "fontSize": 24,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "6 dari 7 jenis barang dalam kondisi aman",
+      "x": 1065,
+      "y": 660,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "shape.ellipse",
+    "params": {
+      "name": "Ring Track",
+      "x": 1380,
+      "y": 595,
+      "width": 75,
+      "height": 75,
+      "props": {
+        "fill": "#8FD02F",
+        "stroke": "#FFFFFF",
+        "strokeWeight": 6
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "86%",
+      "x": 1400,
+      "y": 625,
+      "props": {
+        "fontSize": 14,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "page.add",
+    "params": {
+      "name": "🎨 Design System & Tokens"
+    }
+  },
+  {
+    "command": "page.setBackground",
+    "params": {
+      "color": "#EDEFE8"
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Design Tokens Header",
+      "x": 80,
+      "y": 60,
+      "width": 1800,
+      "height": 110,
+      "props": {
+        "fill": "#CDE8A4",
+        "cornerRadius": 20,
+        "stroke": "#8FD02F",
+        "strokeWeight": 2
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "NamoraStorage — Color Palette, Typography & 27 Vector Icons",
+      "x": 120,
+      "y": 88,
+      "props": {
+        "fontSize": 24,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Comprehensive token specifications, responsive color variables (Light/Dark) & full vector icon library",
+      "x": 120,
+      "y": 124,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "1. Color Palette Tokens & Semantic Roles",
+      "x": 80,
+      "y": 200,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Brand Lime",
+      "x": 80,
+      "y": 240,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#8FD02F",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Brand Lime",
+      "x": 94,
+      "y": 256,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#8FD02F",
+      "x": 94,
+      "y": 278,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Primary CTA, FAB",
+      "x": 94,
+      "y": 306,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Brand Deep",
+      "x": 300,
+      "y": 240,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#47800A",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Brand Deep",
+      "x": 314,
+      "y": 256,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#47800A",
+      "x": 314,
+      "y": 278,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.85)"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Text accent, active state",
+      "x": 314,
+      "y": 306,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.7)"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Hero Green",
+      "x": 520,
+      "y": 240,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#CDE8A4",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Hero Green",
+      "x": 534,
+      "y": 256,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#CDE8A4",
+      "x": 534,
+      "y": 278,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Hero banner container",
+      "x": 534,
+      "y": 306,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Soft Green",
+      "x": 740,
+      "y": 240,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#E2F1CB",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Soft Green",
+      "x": 754,
+      "y": 256,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#E2F1CB",
+      "x": 754,
+      "y": 278,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Badges, selected day",
+      "x": 754,
+      "y": 306,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch WhatsApp Green",
+      "x": 960,
+      "y": 240,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#25D366",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "WhatsApp Green",
+      "x": 974,
+      "y": 256,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#25D366",
+      "x": 974,
+      "y": 278,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.85)"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "WhatsApp share button",
+      "x": 974,
+      "y": 306,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.7)"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Mark In (Masuk)",
+      "x": 1180,
+      "y": 240,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#5FA515",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Mark In (Masuk)",
+      "x": 1194,
+      "y": 256,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#5FA515",
+      "x": 1194,
+      "y": 278,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.85)"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Inbound indicators",
+      "x": 1194,
+      "y": 306,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.7)"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Mark Out (Keluar)",
+      "x": 1400,
+      "y": 240,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#2F7FD1",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Mark Out (Keluar)",
+      "x": 1414,
+      "y": 256,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#2F7FD1",
+      "x": 1414,
+      "y": 278,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.85)"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Outbound indicators",
+      "x": 1414,
+      "y": 306,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.7)"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Out Soft",
+      "x": 1620,
+      "y": 240,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#DCEAF9",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Out Soft",
+      "x": 1634,
+      "y": 256,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#DCEAF9",
+      "x": 1634,
+      "y": 278,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Outbound pill ground",
+      "x": 1634,
+      "y": 306,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Warning Orange",
+      "x": 80,
+      "y": 350,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#FDEBD0",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Warning Orange",
+      "x": 94,
+      "y": 366,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#FDEBD0",
+      "x": 94,
+      "y": 388,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Stok menipis background",
+      "x": 94,
+      "y": 416,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Danger Bad",
+      "x": 300,
+      "y": 350,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#9E2229",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Danger Bad",
+      "x": 314,
+      "y": 366,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#9E2229",
+      "x": 314,
+      "y": 388,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.85)"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Stok kosong / purge",
+      "x": 314,
+      "y": 416,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.7)"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Neutral Ink",
+      "x": 520,
+      "y": 350,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#14180E",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Neutral Ink",
+      "x": 534,
+      "y": 366,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#14180E",
+      "x": 534,
+      "y": 388,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.85)"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Primary typography",
+      "x": 534,
+      "y": 416,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.7)"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Neutral Muted",
+      "x": 740,
+      "y": 350,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#6C7360",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Neutral Muted",
+      "x": 754,
+      "y": 366,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#6C7360",
+      "x": 754,
+      "y": 388,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.85)"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Subtitles & secondary",
+      "x": 754,
+      "y": 416,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "rgba(255,255,255,0.7)"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Card Surface",
+      "x": 960,
+      "y": 350,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 14,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Card Surface",
+      "x": 974,
+      "y": 366,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#FFFFFF",
+      "x": 974,
+      "y": 388,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Card containers",
+      "x": 974,
+      "y": 416,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Field Ground",
+      "x": 1180,
+      "y": 350,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#F2F4EC",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Field Ground",
+      "x": 1194,
+      "y": 366,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#F2F4EC",
+      "x": 1194,
+      "y": 388,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Inputs & secondary rows",
+      "x": 1194,
+      "y": 416,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Border Line",
+      "x": 1400,
+      "y": 350,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#E3E7DA",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Border Line",
+      "x": 1414,
+      "y": 366,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#E3E7DA",
+      "x": 1414,
+      "y": 388,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Separators & dividers",
+      "x": 1414,
+      "y": 416,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Swatch Canvas Ground",
+      "x": 1620,
+      "y": 350,
+      "width": 200,
+      "height": 95,
+      "props": {
+        "fill": "#EDEFE8",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Canvas Ground",
+      "x": 1634,
+      "y": 366,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "#EDEFE8",
+      "x": 1634,
+      "y": 388,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "App page ground",
+      "x": 1634,
+      "y": 416,
+      "props": {
+        "fontSize": 10,
+        "fontFamily": "Inter",
+        "fill": "#47800A"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "2. Typography Hierarchy (Plus Jakarta Sans & DM Mono)",
+      "x": 80,
+      "y": 500,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Typography Showcase Card",
+      "x": 80,
+      "y": 535,
+      "width": 880,
+      "height": 260,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 20,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Heading 1 — 26px Bold · Judul Halaman Utama",
+      "x": 110,
+      "y": 560,
+      "props": {
+        "fontSize": 26,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Heading 2 — 20px Bold · Judul Bagian / Kartu",
+      "x": 110,
+      "y": 605,
+      "props": {
+        "fontSize": 20,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Section Title — 16px SemiBold · Nama Barang & Sub-judul",
+      "x": 110,
+      "y": 645,
+      "props": {
+        "fontSize": 16,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Body / Label — 14px Medium · Teks Antarmuka & Keterangan",
+      "x": 110,
+      "y": 680,
+      "props": {
+        "fontSize": 14,
+        "fontFamily": "Inter",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Specs / Code — 12px Mono · NL-0001 · 200 × 160 cm · 450 g",
+      "x": 110,
+      "y": 715,
+      "props": {
+        "fontSize": 12,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Caption — 11px Regular · Timestamp, Satuan & Petunjuk",
+      "x": 110,
+      "y": 745,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fill": "#6C7360"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "3. Fabric Color Swatch Presets (Formulir Barang)",
+      "x": 80,
+      "y": 800,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Preset Putih",
+      "x": 80,
+      "y": 835,
+      "width": 100,
+      "height": 75,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 14,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Putih",
+      "x": 90,
+      "y": 883,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Preset Krem",
+      "x": 195,
+      "y": 835,
+      "width": 100,
+      "height": 75,
+      "props": {
+        "fill": "#EFE6D2",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Krem",
+      "x": 205,
+      "y": 883,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Preset Abu-abu",
+      "x": 310,
+      "y": 835,
+      "width": 100,
+      "height": 75,
+      "props": {
+        "fill": "#B9B7B0",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Abu-abu",
+      "x": 320,
+      "y": 883,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Preset Hitam",
+      "x": 425,
+      "y": 835,
+      "width": 100,
+      "height": 75,
+      "props": {
+        "fill": "#26282B",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Hitam",
+      "x": 435,
+      "y": 883,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Preset Navy",
+      "x": 540,
+      "y": 835,
+      "width": 100,
+      "height": 75,
+      "props": {
+        "fill": "#1F3A5F",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Navy",
+      "x": 550,
+      "y": 883,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Preset Hijau sage",
+      "x": 655,
+      "y": 835,
+      "width": 100,
+      "height": 75,
+      "props": {
+        "fill": "#9CAF88",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Hijau sage",
+      "x": 665,
+      "y": 883,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Preset Terakota",
+      "x": 770,
+      "y": 835,
+      "width": 100,
+      "height": 75,
+      "props": {
+        "fill": "#B5654A",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Terakota",
+      "x": 780,
+      "y": 883,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#FFFFFF"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Preset Pink dusty",
+      "x": 885,
+      "y": 835,
+      "width": 100,
+      "height": 75,
+      "props": {
+        "fill": "#D9A5A8",
+        "cornerRadius": 14,
+        "stroke": "none",
+        "strokeWeight": 1.5
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Pink dusty",
+      "x": 895,
+      "y": 883,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "4. Native Vector Icon Library (27 Icons Extracted from App)",
+      "x": 80,
+      "y": 960,
+      "props": {
+        "fontSize": 18,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-archive",
+      "x": 80,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-archive.svg",
+      "x": 100,
+      "y": 1016,
+      "name": "i-archive"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-archive",
+      "x": 94,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-bell",
+      "x": 230,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-bell.svg",
+      "x": 250,
+      "y": 1016,
+      "name": "i-bell"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-bell",
+      "x": 244,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-bolt",
+      "x": 380,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-bolt.svg",
+      "x": 400,
+      "y": 1016,
+      "name": "i-bolt"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-bolt",
+      "x": 394,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-box",
+      "x": 530,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-box.svg",
+      "x": 550,
+      "y": 1016,
+      "name": "i-box"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-box",
+      "x": 544,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-cal",
+      "x": 680,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-cal.svg",
+      "x": 700,
+      "y": 1016,
+      "name": "i-cal"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-cal",
+      "x": 694,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-camera",
+      "x": 830,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-camera.svg",
+      "x": 850,
+      "y": 1016,
+      "name": "i-camera"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-camera",
+      "x": 844,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-chart",
+      "x": 980,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-chart.svg",
+      "x": 1000,
+      "y": 1016,
+      "name": "i-chart"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-chart",
+      "x": 994,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-clock",
+      "x": 1130,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-clock.svg",
+      "x": 1150,
+      "y": 1016,
+      "name": "i-clock"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-clock",
+      "x": 1144,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-db",
+      "x": 1280,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-db.svg",
+      "x": 1300,
+      "y": 1016,
+      "name": "i-db"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-db",
+      "x": 1294,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-dl",
+      "x": 1430,
+      "y": 1000,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-dl.svg",
+      "x": 1450,
+      "y": 1016,
+      "name": "i-dl"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-dl",
+      "x": 1444,
+      "y": 1062,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-edit",
+      "x": 80,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-edit.svg",
+      "x": 100,
+      "y": 1121,
+      "name": "i-edit"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-edit",
+      "x": 94,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-grid",
+      "x": 230,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-grid.svg",
+      "x": 250,
+      "y": 1121,
+      "name": "i-grid"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-grid",
+      "x": 244,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-home",
+      "x": 380,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-home.svg",
+      "x": 400,
+      "y": 1121,
+      "name": "i-home"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-home",
+      "x": 394,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-image",
+      "x": 530,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-image.svg",
+      "x": 550,
+      "y": 1121,
+      "name": "i-image"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-image",
+      "x": 544,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-in",
+      "x": 680,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-in.svg",
+      "x": 700,
+      "y": 1121,
+      "name": "i-in"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-in",
+      "x": 694,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-l",
+      "x": 830,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-l.svg",
+      "x": 850,
+      "y": 1121,
+      "name": "i-l"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-l",
+      "x": 844,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-minus",
+      "x": 980,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-minus.svg",
+      "x": 1000,
+      "y": 1121,
+      "name": "i-minus"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-minus",
+      "x": 994,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-out",
+      "x": 1130,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-out.svg",
+      "x": 1150,
+      "y": 1121,
+      "name": "i-out"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-out",
+      "x": 1144,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-plus",
+      "x": 1280,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-plus.svg",
+      "x": 1300,
+      "y": 1121,
+      "name": "i-plus"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-plus",
+      "x": 1294,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-r",
+      "x": 1430,
+      "y": 1105,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-r.svg",
+      "x": 1450,
+      "y": 1121,
+      "name": "i-r"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-r",
+      "x": 1444,
+      "y": 1167,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-restore",
+      "x": 80,
+      "y": 1210,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-restore.svg",
+      "x": 100,
+      "y": 1226,
+      "name": "i-restore"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-restore",
+      "x": 94,
+      "y": 1272,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-scan",
+      "x": 230,
+      "y": 1210,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-scan.svg",
+      "x": 250,
+      "y": 1226,
+      "name": "i-scan"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-scan",
+      "x": 244,
+      "y": 1272,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-search",
+      "x": 380,
+      "y": 1210,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-search.svg",
+      "x": 400,
+      "y": 1226,
+      "name": "i-search"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-search",
+      "x": 394,
+      "y": 1272,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-sheet",
+      "x": 530,
+      "y": 1210,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-sheet.svg",
+      "x": 550,
+      "y": 1226,
+      "name": "i-sheet"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-sheet",
+      "x": 544,
+      "y": 1272,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-trash",
+      "x": 680,
+      "y": 1210,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-trash.svg",
+      "x": 700,
+      "y": 1226,
+      "name": "i-trash"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-trash",
+      "x": 694,
+      "y": 1272,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-wa",
+      "x": 830,
+      "y": 1210,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-wa.svg",
+      "x": 850,
+      "y": 1226,
+      "name": "i-wa"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-wa",
+      "x": 844,
+      "y": 1272,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Card i-x",
+      "x": 980,
+      "y": 1210,
+      "width": 135,
+      "height": 90,
+      "props": {
+        "fill": "#FFFFFF",
+        "cornerRadius": 16,
+        "stroke": "#E3E7DA",
+        "strokeWeight": 1
+      }
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-x.svg",
+      "x": 1000,
+      "y": 1226,
+      "name": "i-x"
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "i-x",
+      "x": 994,
+      "y": 1272,
+      "props": {
+        "fontSize": 11,
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  }
+]

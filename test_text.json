@@ -1,0 +1,51 @@
+[
+  {
+    "command": "page.rename",
+    "params": {
+      "name": "Test Layout"
+    }
+  },
+  {
+    "command": "frame.create",
+    "params": {
+      "name": "Header Card",
+      "width": 400,
+      "height": 120,
+      "x": 50,
+      "y": 50,
+      "props": {
+        "fill": "#CDE8A4",
+        "cornerRadius": 20
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Namora Storage",
+      "x": 24,
+      "y": 24,
+      "parent": 2,
+      "props": {
+        "fontSize": 22,
+        "fontFamily": "Plus Jakarta Sans",
+        "fontStyle": "Bold",
+        "fill": "#14180E"
+      }
+    }
+  },
+  {
+    "command": "text.create",
+    "params": {
+      "text": "Sistem Manajemen Stok & Inventaris",
+      "x": 24,
+      "y": 58,
+      "parent": 2,
+      "props": {
+        "fontSize": 13,
+        "fontFamily": "Plus Jakarta Sans",
+        "fill": "#6C7360"
+      }
+    }
+  }
+]

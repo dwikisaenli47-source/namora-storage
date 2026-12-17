@@ -1,0 +1,251 @@
+[
+  {
+    "command": "page.rename",
+    "params": {
+      "name": "Icons"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-archive.svg",
+      "x": 50,
+      "y": 50,
+      "name": "Icon / i-archive"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-bell.svg",
+      "x": 170,
+      "y": 50,
+      "name": "Icon / i-bell"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-bolt.svg",
+      "x": 290,
+      "y": 50,
+      "name": "Icon / i-bolt"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-box.svg",
+      "x": 410,
+      "y": 50,
+      "name": "Icon / i-box"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-cal.svg",
+      "x": 530,
+      "y": 50,
+      "name": "Icon / i-cal"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-camera.svg",
+      "x": 650,
+      "y": 50,
+      "name": "Icon / i-camera"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-chart.svg",
+      "x": 50,
+      "y": 150,
+      "name": "Icon / i-chart"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-clock.svg",
+      "x": 170,
+      "y": 150,
+      "name": "Icon / i-clock"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-db.svg",
+      "x": 290,
+      "y": 150,
+      "name": "Icon / i-db"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-dl.svg",
+      "x": 410,
+      "y": 150,
+      "name": "Icon / i-dl"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-edit.svg",
+      "x": 530,
+      "y": 150,
+      "name": "Icon / i-edit"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-grid.svg",
+      "x": 650,
+      "y": 150,
+      "name": "Icon / i-grid"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-home.svg",
+      "x": 50,
+      "y": 250,
+      "name": "Icon / i-home"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-image.svg",
+      "x": 170,
+      "y": 250,
+      "name": "Icon / i-image"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-in.svg",
+      "x": 290,
+      "y": 250,
+      "name": "Icon / i-in"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-l.svg",
+      "x": 410,
+      "y": 250,
+      "name": "Icon / i-l"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-minus.svg",
+      "x": 530,
+      "y": 250,
+      "name": "Icon / i-minus"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-out.svg",
+      "x": 650,
+      "y": 250,
+      "name": "Icon / i-out"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-plus.svg",
+      "x": 50,
+      "y": 350,
+      "name": "Icon / i-plus"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-r.svg",
+      "x": 170,
+      "y": 350,
+      "name": "Icon / i-r"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-restore.svg",
+      "x": 290,
+      "y": 350,
+      "name": "Icon / i-restore"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-scan.svg",
+      "x": 410,
+      "y": 350,
+      "name": "Icon / i-scan"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-search.svg",
+      "x": 530,
+      "y": 350,
+      "name": "Icon / i-search"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-sheet.svg",
+      "x": 650,
+      "y": 350,
+      "name": "Icon / i-sheet"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-trash.svg",
+      "x": 50,
+      "y": 450,
+      "name": "Icon / i-trash"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-wa.svg",
+      "x": 170,
+      "y": 450,
+      "name": "Icon / i-wa"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets\\icons\\i-x.svg",
+      "x": 290,
+      "y": 450,
+      "name": "Icon / i-x"
+    }
+  }
+]

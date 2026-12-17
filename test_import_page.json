@@ -1,0 +1,32 @@
+[
+  {
+    "command": "page.rename",
+    "params": {
+      "name": "Mobile Screens"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets/screens/01_beranda.png",
+      "x": 0,
+      "y": 0,
+      "name": "01 Beranda"
+    }
+  },
+  {
+    "command": "page.add",
+    "params": {
+      "name": "Icons"
+    }
+  },
+  {
+    "command": "file.import",
+    "params": {
+      "path": "figcraft_assets/icons/i-wa.svg",
+      "x": 0,
+      "y": 0,
+      "name": "Icon WhatsApp"
+    }
+  }
+]

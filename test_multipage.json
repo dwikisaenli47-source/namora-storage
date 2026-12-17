@@ -1,0 +1,8 @@
+[
+  {"command": "page.rename", "params": {"name": "?? Mobile Screens"}},
+  {"command": "frame.create", "params": {"name": "Test Frame 1", "width": 412, "height": 890, "x": 0, "y": 0, "props": {"fill": "#EDEFE8"}}},
+  {"command": "page.add", "params": {"name": "?? Components"}},
+  {"command": "frame.create", "params": {"name": "Test Frame 2", "width": 300, "height": 100, "x": 0, "y": 0, "props": {"fill": "#FFFFFF"}}},
+  {"command": "page.add", "params": {"name": "?? Design Tokens"}},
+  {"command": "frame.create", "params": {"name": "Test Frame 3", "width": 500, "height": 500, "x": 0, "y": 0, "props": {"fill": "#F2F4EC"}}}
+]
